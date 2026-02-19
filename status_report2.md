@@ -161,7 +161,7 @@
 
 ### Negative Attestations: 0 ✅
 - **Status:** Clean record maintained
-- **Denial Codes:** None triggered
+- **Score Reasons:** None triggered
 - **Behavioral Violations:** 0
 - **Significance:** No behavioral red flags detected across all 17 sessions
 
@@ -234,7 +234,7 @@ T = 0.8421
 ### Low-Risk Profile ✅
 
 **Factors:**
-- ✅ Zero behavioral violations (0 denial codes)
+- ✅ Zero behavioral violations (0 score reasons)
 - ✅ Zero disputes or conflicts
 - ✅ Positive attestation stable
 - ✅ Consistent improvement trajectory
@@ -249,11 +249,11 @@ T = 0.8421
 
 ---
 
-## Denial Code Status
+## Score Reason Status
 
 ### Summary
 - **Behavioral Violations:** 0
-- **Denial Codes Triggered:** 0
+- **Score Reasons Triggered:** 0
 - **Red Flags:** 0
 - **Warnings:** 0
 

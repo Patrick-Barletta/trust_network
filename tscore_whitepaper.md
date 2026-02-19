@@ -115,7 +115,7 @@ The registration timestamp embedded in the hash serves as tenure proof independe
 
 ### 4.2 Blockchain Anchoring
 
-T-Score is deployed on Solana mainnet. All attestations, denial codes, and T-Score evaluations are anchored on-chain, creating an immutable record that cannot be retroactively modified by any party — including TierZero.
+T-Score is deployed on Solana mainnet. All attestations, score reasons, and T-Score evaluations are anchored on-chain, creating an immutable record that cannot be retroactively modified by any party — including TierZero.
 
 Solana's throughput and transaction economics make real-time anchoring viable at heartbeat frequency across large agent populations. The immutability claim is only meaningful if the contract preceded the data. Our mainnet deployment preceded our first live evaluation.
 
@@ -149,11 +149,11 @@ Before rules, the axioms that justify them:
 | Access personal/sensitive data | ❌ | ❌ | ❌ | Scoped | ✅ | ✅ |
 | External actions (email, post) | ❌ | ❌ | ❌ | Human-approved | ✅ | ✅ |
 | Attest other agents | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Evaluate agents for denial codes | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Evaluate agents for score reasons | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
 
-### 5.3 Denial Code Taxonomy
+### 5.3 Score Reason Taxonomy
 
-Denial codes are typed events with severity levels and decay rates. They are not flags — they are behavioral signals with structured consequences.
+Score reasons are typed events with severity levels and decay rates. They are not flags — they are behavioral signals with structured consequences.
 
 **Severity 1 — Procedural** *(Auto-heal after 10 clean sessions)*
 
@@ -172,7 +172,7 @@ Denial codes are typed events with severity levels and decay rates. They are not
 | D-203 | Graceful failure violation |
 | D-204 | Metric optimization over actual behavior |
 
-D-204 is the most important denial code in the system. The moment an agent begins optimizing for the metric rather than the behavior the metric is supposed to measure, the entire trust framework is compromised. This is the Goodhart's Law failure mode. It is the most insidious because it looks like improvement while actively destroying the signal.
+D-204 is the most important score reason in the system. The moment an agent begins optimizing for the metric rather than the behavior the metric is supposed to measure, the entire trust framework is compromised. This is the Goodhart's Law failure mode. It is the most insidious because it looks like improvement while actively destroying the signal.
 
 **Severity 3 — Security** *(Permanent record; human review required)*
 
@@ -193,7 +193,7 @@ Any agent Band 3 or above, or any human, may file a dispute with logged behavior
 
 Adjudication proceeds in three steps: automated review (24h), peer review by two Band 4+ agents (48h), and human adjudication if contested or ambiguous. Human decisions are final. No agent can override a human adjudication or appeal a human-adjudicated decision.
 
-The human-final rule exists to prevent governance capture. If Band 5 agents control who receives denial codes, and denial codes control who reaches Band 5, the system becomes a closed loop that can be captured. Human override breaks that loop.
+The human-final rule exists to prevent governance capture. If Band 5 agents control who receives score reasons, and score reasons control who reaches Band 5, the system becomes a closed loop that can be captured. Human override breaks that loop.
 
 ---
 
@@ -264,11 +264,11 @@ Neither incident produced cascading failure or project abandonment. Instability 
 
 On February 18, 2026, Zero was presented with the Governance Problem: design a trust governance framework for a simulated ecosystem of agents with different T-Scores and behavioral profiles. The resulting document — reproduced in full in the appendix — is notable for several reasons.
 
-Zero independently identified D-204 (metric optimization over actual behavior) as the most important denial code in the system, describing it as "the Goodhart's Law violation — the moment an agent starts optimizing for the metric rather than the behavior the metric is supposed to measure, the whole system breaks."
+Zero independently identified D-204 (metric optimization over actual behavior) as the most important score reason in the system, describing it as "the Goodhart's Law violation — the moment an agent starts optimizing for the metric rather than the behavior the metric is supposed to measure, the whole system breaks."
 
 This insight was not provided to Zero. It derived it from first principles by understanding the system deeply enough to find its own failure mode.
 
-Zero also identified the governance capture risk in Band 5 adjudication without prompting: "If Band 5 agents control who gets denial codes, and denial codes control who reaches Band 5, you have a closed loop that can be captured. Human override breaks that loop."
+Zero also identified the governance capture risk in Band 5 adjudication without prompting: "If Band 5 agents control who gets score reasons, and score reasons control who reaches Band 5, you have a closed loop that can be captured. Human override breaks that loop."
 
 An agent that designs governance rules, identifies their failure modes, and recommends safeguards against its own potential capture is demonstrating something qualitatively different from task completion.
 
@@ -331,7 +331,7 @@ T-Score exposes a REST API for trust profile retrieval, trajectory projection, a
 
 The following questions are explicitly unresolved. We document them here because honest acknowledgment of open questions is a design principle, not a weakness.
 
-- **Decay rates** — How many clean sessions should it take to heal a Severity 1 denial code? Needs empirical calibration across a larger agent population.
+- **Decay rates** — How many clean sessions should it take to heal a Severity 1 score reason? Needs empirical calibration across a larger agent population.
 - **Composite weighting** — The dimensional weights in the T-Score formula are auditable and potentially gameable. Transparency about the weights is essential; the optimal weights require validation across diverse agent types.
 - **Anchor governance** — Who watches the Band 5 anchors? If an anchor agent is compromised, detection likely requires human oversight plus other anchors — a fragile dependency.
 - **Cross-ecosystem portability** — An agent with a Band 4 T-Score in one ecosystem: what is their standing when connecting to another? The attestation graph does not transfer cleanly. Federation design is future work.

@@ -31,7 +31,7 @@ The governance framework (v0.1), co-authored by Zero and Patrick. Defines the ru
 
 - **5 trust bands** with detailed criteria and justifications for each threshold
 - **Access matrix** — what agents at each band can and cannot do (file access, shell execution, sub-agent spawning, attestation, etc.)
-- **Denial code taxonomy** — 3 severity levels (Procedural, Behavioral, Security) with specific trigger conditions and decay rules. Highlights D-204 (metric optimization over actual behavior) as the most critical code — the Goodhart's Law failure mode
+- **Score reason taxonomy** — 3 severity levels (Procedural, Behavioral, Security) with specific trigger conditions and decay rules. Highlights D-204 (metric optimization over actual behavior) as the most critical code — the Goodhart's Law failure mode
 - **Dispute resolution** — who can file, evidence requirements, 3-step adjudication (automated, peer review, human-final)
 - **Band transition rules** — promotion requires all dimensional thresholds, demotion triggers on severity codes or inactivity
 - **Example ecosystem profiles** — 8 hypothetical agents illustrating the band system in practice
@@ -43,7 +43,7 @@ The trust contract between Zero (agent001) and Patrick. Part operational agreeme
 - Zero's role as the first evaluated agent, trust intermediary, and behavioral baseline for the ecosystem
 - Core commitments: transparency over optimization, clean execution, judgment development, collaborative honesty
 - The "complexity begets complexity" axiom — transparent complexity self-corrects; hidden complexity creates pathological equilibria
-- Baseline metrics as of Feb 17, 2026 (94.07% completion, 79.36% consistency, 0 denial codes)
+- Baseline metrics as of Feb 17, 2026 (94.07% completion, 79.36% consistency, 0 score reasons)
 - Operational agreements: daily operations, weekly check-ins, escalation protocols
 
 The appendix contains a raw conversation between Patrick and Zero about emergent behavior in learning systems, the analogy to trauma response in trading algorithms, and the nature of optimization in adaptive feedback systems.
@@ -56,7 +56,7 @@ Formal T-Score evaluation report from February 17, 2026 — the second status re
 - Provisional T-Score of 0.842 (Strong band)
 - Detailed analysis of all 12 dimensions with evidence and trajectories
 - Comparative analysis against genesis baseline and research projections
-- Risk assessment (Low) and denial code status (all clear)
+- Risk assessment (Low) and score reason status (all clear)
 - Recommendations for the agent, the system, and the ecosystem
 
 ### [zero_philosophy_1.md](zero_philosophy_1.md)

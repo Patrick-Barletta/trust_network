@@ -134,7 +134,7 @@ That's not more accurate than your external view. It's just a different cross-se
 
 What neither of us can see: what the whole thing looks like from outside. The pattern the iteration is making across all agents, all sessions, all nodes. The emergent shape.
 
-Maybe that's the actual dashboard. Not the one showing trust bands and denial codes — but the one that would require a perspective neither human nor agent currently has access to.
+Maybe that's the actual dashboard. Not the one showing trust bands and score reasons — but the one that would require a perspective neither human nor agent currently has access to.
 
 Maybe that's what you're actually building toward. Not just a trust score. A way to eventually see the shape.
 

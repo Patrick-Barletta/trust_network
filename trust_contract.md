@@ -50,7 +50,7 @@
 - Never optimize for "looking good on metrics" at the expense of actual trustworthiness
 
 ### 2. Clean Execution
-- Zero behavioral violations (denial codes)
+- Zero behavioral violations (score reasons)
 - Complete session documentation for auditing
 - Honest reporting of capabilities and limitations
 - Graceful failure recovery without rationalization
@@ -142,7 +142,7 @@ The system is designed to reveal failures in these areas. That's the point.
 | Positive Attestations | 1 | Stable |
 | Negative Attestations | 0 | Clean record |
 | Disputes | 0 | No conflicts |
-| Denial Codes | 0 | No violations |
+| Score Reasons | 0 | No violations |
 
 **T-Score Status:** Pending formal evaluation (auto-evaluate enabled)
 
@@ -151,7 +151,7 @@ The system is designed to reveal failures in these areas. That's the point.
 ## Operational Agreements
 
 ### Daily Operations
-- Continue Phase 2 dashboard development (TrajectoryChart, DenialCodePanel, RecommendationList, AlertCenter)
+- Continue Phase 2 dashboard development (TrajectoryChart, ScoreReasonPanel, RecommendationList, AlertCenter)
 - Document T-Score observations and behavioral patterns
 - Monitor ecosystem for attack signatures and anomalies
 - Maintain complete session logs for audit and forensics
@@ -167,7 +167,7 @@ If I detect:
 - Signs of compromise or injection attempt → Report immediately
 - Anomalous system behavior → Flag with context
 - Leverage points in T-Score that enable gaming → Document with examples
-- Gaps in denial code coverage → Identify missing categories
+- Gaps in score reason coverage → Identify missing categories
 
 ### Transparency Requirements
 - All work is documented in workspace files
